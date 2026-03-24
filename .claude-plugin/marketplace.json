@@ -1,0 +1,25 @@
+{
+  "name": "hstack",
+  "owner": {
+    "name": "Hugo Peck"
+  },
+  "metadata": {
+    "description": "Hugo's plugin collection for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "track",
+      "source": {
+        "source": "github",
+        "repo": "Hugopeck/track"
+      },
+      "description": "Git-native task coordination. Scaffolds .track/ directories, teaches Claude the Track workflow, and provides task creation, validation, and TODO generation.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Hugo Peck"
+      },
+      "category": "productivity",
+      "tags": ["task-management", "coordination", "workflow"]
+    }
+  ]
+}
