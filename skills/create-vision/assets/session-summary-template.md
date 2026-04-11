@@ -1,7 +1,7 @@
 # Session Summary: <title>
 
 - Date: <ISO-8601 timestamp>
-- Skill: `clarify-vision`
+- Skill: `create-vision`
 - Branch: `<git-branch>`
 - Plan slug: `<plan-slug>`
 - Status: `<DONE|DONE_WITH_CONCERNS|BLOCKED|NEEDS_CONTEXT>`

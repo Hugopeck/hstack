@@ -1,9 +1,9 @@
 ---
-name: think-product-idea
+name: clarify-idea
 description: Explore and sharpen a rough product idea before writing code. Use when the user has a vague concept, wants builder-style brainstorming, or needs a saved design brief with alternatives, optional UI mockup, and light repo-local continuity.
 ---
 
-# think-product-idea
+# clarify-idea
 
 Think through a product idea, pressure it with alternatives, optionally sketch one UI direction, and save the result under `.hstack/`.
 
@@ -29,6 +29,16 @@ Think through a product idea, pressure it with alternatives, optionally sketch o
 - **Repo-local state only.** Never depend on `~/.gstack`, `~/.claude/skills/gstack`, or gstack binaries. Write everything under `.hstack/`.
 - **Alternatives are mandatory.** Always generate 2–3 approaches before recommending one. Never skip this step.
 - **Privacy-gated search only.** Ask permission before any web research. Search generalized category terms only — never proprietary names or stealth wording.
+
+## Solo Operator Positioning
+
+This skill is for solo operators and indie hackers building bootstrapped software products.
+
+Assume one person, no outside capital, no team to hire. The idea being developed should aim at something real people will pay for — not a free tool, not a prototype, not a demo. Revenue is the target. Sustainability is the bar.
+
+Low to mid scale is a valid and complete outcome. Not every product needs to become a platform. A focused tool with paying customers and healthy margins is a better outcome than a sprawling product chasing growth.
+
+Do not apply startup-founder logic, PMF interrogation frameworks, or investor-readiness thinking. The only readiness that matters is: will someone pay for this, and can one person plus AI build and maintain it?
 
 ## Voice
 
@@ -179,6 +189,7 @@ Ask these **one at a time**. Smart-skip questions the user already answered.
 - What's the fastest path to something you can actually use or share?
 - What existing thing is closest to this, and how is yours different?
 - What would you add if you had unlimited time?
+- Who would pay for this today, and what would they need to see before pulling out their card?
 
 After all relevant questions are answered or the user triggers the escape hatch, proceed to Phase 3.
 
@@ -254,7 +265,7 @@ Create one static HTML mockup.
 
 Rules:
 
-- Read `skills/think-product-idea/assets/mockup-template.html` and use it as the starting scaffold.
+- Read `skills/clarify-idea/assets/mockup-template.html` and use it as the starting scaffold.
 - Replace the `{{...}}` template variables with idea-specific content. Available variables: `{{title}}`, `{{summary}}`, `{{metric_one}}`, `{{metric_one_label}}`, `{{metric_two}}`, `{{metric_two_label}}`, `{{highlight_title}}`, `{{highlight_copy}}`.
 - Modify the layout, structure, and styles as needed to match the idea's interaction model.
 - One mockup only — presentable, not production-ready.
@@ -264,7 +275,7 @@ Rules:
 
 ## Phase 7: Design Doc
 
-Write the builder brief to `.hstack/ideas/` using `skills/think-product-idea/assets/design-doc-template.md`.
+Write the builder brief to `.hstack/ideas/` using `skills/clarify-idea/assets/design-doc-template.md`.
 
 ### Required Frontmatter
 
@@ -335,7 +346,7 @@ After the user approves the design doc, execute these steps:
 1. Summarize what was decided.
 2. Point to saved artifact paths.
 3. State the final status.
-4. Write a session summary markdown file using `skills/think-product-idea/assets/session-summary-template.md`.
+4. Write a session summary markdown file using `skills/clarify-idea/assets/session-summary-template.md`.
 5. Append a JSON object to `.hstack/sessions/sessions.jsonl` with:
    - `ts`
    - `skill`

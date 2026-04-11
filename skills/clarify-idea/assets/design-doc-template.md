@@ -1,5 +1,5 @@
 ---
-skill: think-product-idea
+skill: clarify-idea
 created_at: <ISO-8601 timestamp>
 branch: <git-branch>
 idea_slug: <idea-slug>

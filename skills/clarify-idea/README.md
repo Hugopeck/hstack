@@ -1,4 +1,4 @@
-# think-product-idea
+# clarify-idea
 
 Builder-only skill for turning a rough product idea into a saved design brief.
 

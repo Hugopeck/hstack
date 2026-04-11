@@ -1,4 +1,4 @@
-# clarify-vision porting notes
+# create-vision porting notes
 
 This repo ports a narrow subset of `gstack/plan-ceo-review` into a lean personal skill for solo builders.
 
@@ -6,8 +6,8 @@ This repo ports a narrow subset of `gstack/plan-ceo-review` into a lean personal
 
 - Canonical ethos copy: `skills/ETHOS.md`
 - Runtime portable copy: `.hstack/ETHOS.md`
-- Existing idea-stage source skill: `skills/think-product-idea/SKILL.md`
-- Primary vision-stage skill: `skills/clarify-vision/SKILL.md`
+- Existing idea-stage source skill: `skills/clarify-idea/SKILL.md`
+- Primary vision-stage skill: `skills/create-vision/SKILL.md`
 
 ## Brought over
 
@@ -29,7 +29,7 @@ From `plan-ceo-review`:
 - Adversarial review loop
 - Approval gate
 
-From `think-product-idea`:
+From `clarify-idea`:
 
 - repo-local `.hstack/` scaffolding model
 - template-based saved artifacts
@@ -80,8 +80,8 @@ The upstream skill is CEO- and founder-framed. This version keeps the underlying
 Required local dependencies:
 
 - `skills/ETHOS.md`
-- `skills/clarify-vision/assets/vision-template.md`
-- `skills/clarify-vision/assets/session-summary-template.md`
+- `skills/create-vision/assets/vision-template.md`
+- `skills/create-vision/assets/session-summary-template.md`
 
 Deliberately not carried over:
 

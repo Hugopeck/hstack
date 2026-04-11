@@ -1,4 +1,4 @@
-# clarify-vision eval cases
+# create-vision eval cases
 
 ## Case 1: First run bootstraps `.hstack/vision/`
 
@@ -126,7 +126,7 @@
 ## Case 17: Solo-builder guardrails
 
 **Expect:**
-- treats `think-product-idea` outputs as canonical idea-stage input when available
+- treats `clarify-idea` outputs as canonical idea-stage input when available
 - keeps startup-founder framing out of the workflow
 - assumes bootstrapping and one builder plus AI
 - no implementation or code scaffolding

@@ -1,4 +1,4 @@
-# think-product-idea porting notes
+# clarify-idea porting notes
 
 This repo ports a narrow subset of `gstack/office-hours` into a lean personal skill.
 
@@ -6,7 +6,7 @@ This repo ports a narrow subset of `gstack/office-hours` into a lean personal sk
 
 - Canonical ethos copy: `skills/ETHOS.md`
 - Runtime portable copy: `.hstack/ETHOS.md`
-- Primary skill: `skills/think-product-idea/SKILL.md`
+- Primary skill: `skills/clarify-idea/SKILL.md`
 
 ## Brought over
 

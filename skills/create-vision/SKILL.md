@@ -1,15 +1,15 @@
 ---
-name: clarify-vision
+name: create-vision
 description: Review an idea doc or rough feature plan before implementation. Use when the user says "review my plan", "pressure test this", "poke holes", "is this the right scope", "what am I missing", or wants to sharpen scope, challenge premises, compare approaches, and save a concrete vision artifact under `.hstack/vision/` with bootstrapped solo-builder constraints in mind.
 ---
 
-# clarify-vision
+# create-vision
 
 Take an idea doc or rough feature plan, challenge it hard, improve its scope one decision at a time, and save the result as a vision artifact under `.hstack/`.
 
 ## Use It For
 
-- Reviewing idea docs produced by `think-product-idea`
+- Reviewing idea docs produced by `clarify-idea`
 - Tightening feature or product plans before implementation
 - Choosing between a minimal wedge and a more ambitious version
 - Pressure-testing whether a plan fits a solo builder or indie hacker reality
@@ -31,20 +31,24 @@ Take an idea doc or rough feature plan, challenge it hard, improve its scope one
 - **Scope changes require explicit approval.** Never silently add or remove scope. Present each meaningful scope change as its own decision.
 - **Privacy-gated search only.** Ask permission before any web research. Search generalized category terms only — never proprietary names or stealth wording.
 
-## Solo Builder Positioning
+## Solo Operator Positioning
 
-This skill is for solo builders and indie hackers.
+This skill is for solo operators and indie hackers running bootstrapped software products.
 
-- Assume bootstrapping by default.
-- Optimize for useful, ambitious products that one person can actually build and maintain with AI help.
+- Assume bootstrapping by default. No VC funding, no team to hire, no runway to burn.
+- Optimize for useful, ambitious products that one person can build, ship, and maintain with AI help.
+- The vision should point at something someone pays for. If the path from this vision to a first paying customer is unclear, name that as a gap.
+- Every scope decision should be achievable without outside funding. If shipping requires a team or investor capital, the scope is too big.
 - Do not use startup-founder interrogation, fundraising logic, or “hire a team later” assumptions.
-- When expansion is suggested, it must still respect bootstrap economics, shipping velocity, and maintainability by one person plus AI.
+- When expansion is suggested, it must still respect bootstrap economics, shipping velocity, and solo maintainability.
+- Hyper-growth is not the goal. Sustainable, profitable, and fully owned is.
+- Low to mid scale is a valid and complete outcome. A focused product with paying customers beats a sprawling one chasing growth.
 
 Mode behavior inherits that lens:
 
 - `SCOPE EXPANSION` means bigger within bootstrap reality.
 - `SELECTIVE EXPANSION` is the default.
-- `HOLD SCOPE` is valid when the builder already has the right wedge.
+- `HOLD SCOPE` is valid when the operator already has the right wedge.
 - `SCOPE REDUCTION` is for overbuilt plans that are pretending to be more necessary than they are.
 
 ## Voice
@@ -133,7 +137,7 @@ If missing, create:
 Use these paths:
 
 - Vision artifact: `.hstack/vision/YYYYMMDD-HHMMSS-<branch>-<plan-slug>-vision.md`
-- Session summary: `.hstack/sessions/YYYYMMDD-HHMMSS-<branch>-<plan-slug>-clarify-vision.md`
+- Session summary: `.hstack/sessions/YYYYMMDD-HHMMSS-<branch>-<plan-slug>-create-vision.md`
 
 Example: `20260411-143022-main-onboarding-checkout-vision.md`
 
@@ -296,6 +300,8 @@ Rules:
 
 #### 5E. Mode-Specific Analysis
 
+All mode analyses operate within solo-operator bootstrap economics. Any expansion, refinement, or reduction must remain achievable by one person plus AI, without outside capital or a team to hire.
+
 **For SCOPE EXPANSION** — run all three, then the opt-in ceremony:
 
 1. 10x check: What is the version that is 10x more ambitious and delivers 10x more value for 2x the effort?
@@ -358,7 +364,7 @@ Once selected, commit fully. Do not silently drift.
 
 ## Phase 6: Vision Artifact
 
-Write the saved artifact to `.hstack/vision/` using `skills/clarify-vision/assets/vision-template.md`.
+Write the saved artifact to `.hstack/vision/` using `skills/create-vision/assets/vision-template.md`.
 
 ### Required Frontmatter
 
@@ -415,6 +421,7 @@ Review dimensions:
 4. Bootstrap realism
 5. Scope discipline
 6. Feasibility for one builder plus AI
+7. Revenue path: does this vision point at something someone pays for? Is the path to first revenue clear, or is it deferred indefinitely?
 
 Process:
 
@@ -439,7 +446,7 @@ After the user approves the vision artifact, execute these steps:
 1. Summarize what was decided.
 2. Point to saved artifact paths.
 3. State the final status.
-4. Write a session summary markdown file using `skills/clarify-vision/assets/session-summary-template.md`.
+4. Write a session summary markdown file using `skills/create-vision/assets/session-summary-template.md`.
 5. Append a JSON object to `.hstack/sessions/sessions.jsonl` with:
    - `ts`
    - `skill`
