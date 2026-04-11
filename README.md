@@ -12,31 +12,32 @@ Because skills are just Markdown files with clear instructions, they are easy to
 
 ## Installation
 
-Clone hstack and symlink the skills into Claude Code's skills directory:
+Run the setup script — it clones hstack and symlinks all skills into Claude Code:
 
 ```bash
-git clone --depth 1 https://github.com/hugopeck/hstack.git ~/.hstack
-mkdir -p ~/.claude/skills
-ln -s ~/.hstack/skills/clarify-vision ~/.claude/skills/clarify-vision
-ln -s ~/.hstack/skills/think-product-idea ~/.claude/skills/think-product-idea
-ln -s ~/.hstack/skills/ETHOS.md ~/.claude/skills/ETHOS.md
+curl -fsSL https://raw.githubusercontent.com/hugopeck/hstack/main/setup.sh | bash
 ```
+
+Or tell your agent: *"Install hstack: `curl -fsSL https://raw.githubusercontent.com/hugopeck/hstack/main/setup.sh | bash`"*
 
 Start a new Claude Code session — skills activate automatically.
 
 ### Updating
 
+Re-run the same script. It pulls the latest changes and symlinks any new skills:
+
 ```bash
-cd ~/.hstack && git pull
+~/.hstack/setup.sh
 ```
 
-Symlinks point to the clone, so updates take effect immediately.
+Or tell your agent: *"Run `~/.hstack/setup.sh` to update hstack"*
 
 ### Uninstalling
 
 ```bash
-rm ~/.claude/skills/clarify-vision ~/.claude/skills/think-product-idea ~/.claude/skills/ETHOS.md
 rm -rf ~/.hstack
+# Remove symlinks pointing to the now-deleted clone
+find ~/.claude/skills -maxdepth 1 -type l ! -exec test -e {} \; -delete
 ```
 
 ## What's Inside
@@ -58,6 +59,7 @@ hstack follows three core principles from its [builder ethos](skills/ETHOS.md):
 
 ```
 hstack/
+├── setup.sh                        # Install & update script
 ├── skills/
 │   ├── ETHOS.md                    # Builder principles
 │   ├── clarify-vision/             # Vision review skill
