@@ -48,7 +48,7 @@ From `ETHOS.md`:
 
 - `~/.gstack/projects/...` becomes `.hstack/ideas/`
 - `~/.gstack/...builder profile...` becomes `.hstack/sessions/` markdown plus JSONL continuity
-- gstack runtime setup becomes lightweight `.hstack/` scaffolding from local assets
+- gstack runtime setup becomes lightweight `.hstack/` scaffolding written directly by the skill
 - upstream visual runtime becomes one saved static HTML mockup when the idea has a UI
 
 ## Why this version is smaller

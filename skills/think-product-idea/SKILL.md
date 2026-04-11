@@ -94,7 +94,7 @@ Check each item individually. Create only what is missing. Do not overwrite exis
 
 If missing, create:
 
-- `.hstack/README.md` from `skills/think-product-idea/assets/hstack-readme.md`
+- `.hstack/README.md` with a short repo-local runtime note describing `ETHOS.md`, `ideas/`, and `sessions/`
 - `.hstack/ETHOS.md` by copying `~/.claude/skills/ETHOS.md`
 - `.hstack/ideas/`
 - `.hstack/sessions/`

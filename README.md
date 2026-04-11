@@ -17,6 +17,7 @@ Clone hstack and symlink the skills into Claude Code's skills directory:
 ```bash
 git clone --depth 1 https://github.com/hugopeck/hstack.git ~/.hstack
 mkdir -p ~/.claude/skills
+ln -s ~/.hstack/skills/clarify-vision ~/.claude/skills/clarify-vision
 ln -s ~/.hstack/skills/think-product-idea ~/.claude/skills/think-product-idea
 ln -s ~/.hstack/skills/ETHOS.md ~/.claude/skills/ETHOS.md
 ```
@@ -34,7 +35,7 @@ Symlinks point to the clone, so updates take effect immediately.
 ### Uninstalling
 
 ```bash
-rm ~/.claude/skills/think-product-idea ~/.claude/skills/ETHOS.md
+rm ~/.claude/skills/clarify-vision ~/.claude/skills/think-product-idea ~/.claude/skills/ETHOS.md
 rm -rf ~/.hstack
 ```
 
@@ -42,6 +43,7 @@ rm -rf ~/.hstack
 
 ### Skills
 
+- **clarify-vision** — Review an idea doc or rough feature plan before implementation. Runs a structured vision workflow: premise challenge, existing-leverage check, dream-state mapping, alternatives, mode-based scope review, and a saved vision artifact under `.hstack/vision/`.
 - **think-product-idea** — Explore and sharpen a rough product idea before writing code. Runs a structured workflow: context gathering, builder questioning, landscape awareness, alternatives generation, optional UI mockup, and a saved design brief under `.hstack/`.
 
 ### Principles
@@ -58,6 +60,9 @@ hstack follows three core principles from its [builder ethos](skills/ETHOS.md):
 hstack/
 ├── skills/
 │   ├── ETHOS.md                    # Builder principles
+│   ├── clarify-vision/             # Vision review skill
+│   │   ├── SKILL.md
+│   │   └── assets/
 │   └── think-product-idea/         # Product idea skill
 │       ├── SKILL.md
 │       └── assets/

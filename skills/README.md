@@ -21,4 +21,5 @@ Optional additions:
 
 ## Current skills
 
+- `clarify-vision/` — vision-stage review for solo builders, turning idea docs or rough plans into saved pre-implementation visions
 - `think-product-idea/` — builder-only idea development with saved briefs, alternatives, and optional mockups
