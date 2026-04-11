@@ -128,3 +128,25 @@ Together: search first, build the complete version of the right thing, and ship 
 The best tools solve your own problem. hstack exists because its creator wanted it. Every feature was built because it was needed, not because it was requested. When you are building something for yourself, trust that instinct. The specificity of a real problem beats the generality of a hypothetical one every time.
 
 But ship it. The difference between a tool you built for yourself and a product is one paying customer. When someone else pays for the thing you built for yourself, the loop closes. Your taste is your strategy. Your customers are your only investors. Find the people who have the same problem you had, and build it for them too.
+
+---
+
+## The Solo Operator Playbook
+
+There are two well-documented paths to building software products.
+
+The first is the VC path. It is over-documented, celebrated, and clear: find an idea that could scale, recruit a co-founder, start building, write a deck, meet investors, raise a round, fund a runway, optimize for growth. The aspirational first step is Y Combinator. The aspiration is a company valued in the billions.
+
+The second path is equally documented and equally proven — just less celebrated:
+
+1. **Build something you live the pain for.** Not a market you researched. A problem you have, understand completely, and would pay to solve yourself. The specificity of lived pain is the unfair advantage.
+2. **Charge from day one.** Wrap a payment link before the product is finished. Free is not a business model for one person. Price is validation. The first paying stranger is worth more than a thousand signups.
+3. **Ship to people like you, on X.** Don't launch to the world. Find the community that has your problem — usually on X — and share it there. Not a marketing campaign. A conversation between people who understand the pain.
+4. **Deliver improvements at speed.** The product changes weekly. Sometimes daily. Consistent, visible shipping is both the moat and the marketing. People follow progress.
+5. **Support customers publicly, on X.** Handle support in the open. Questions answered publicly help the next customer and the one after that. Support is free marketing, free feedback, and free distribution at once.
+6. **Share the journey.** Post the metrics, the hard calls, the things that broke. The audience that follows the build becomes the distribution. Transparency compounds.
+7. **Keep shipping.** There is no finish line. The compounding effect of consistent releases, public progress, and public support is the business.
+
+The VC path ends with a board, a growth mandate, and a product that answers to investors. This path ends with a product you fully own, that earns while you sleep, and that you can maintain indefinitely with AI.
+
+Both paths are real. Both require years of deliberate work. Both have a known playbook. Choose.

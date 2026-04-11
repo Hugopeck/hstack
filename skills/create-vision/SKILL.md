@@ -43,6 +43,7 @@ This skill is for solo operators and indie hackers running bootstrapped software
 - When expansion is suggested, it must still respect bootstrap economics, shipping velocity, and solo maintainability.
 - Hyper-growth is not the goal. Sustainable, profitable, and fully owned is.
 - Low to mid scale is a valid and complete outcome. A focused product with paying customers beats a sprawling one chasing growth.
+- The vision should fit the solo operator playbook: ship fast, charge from day one, support and share publicly on X. If the vision does not fit that loop, name what breaks it.
 
 Mode behavior inherits that lens:
 

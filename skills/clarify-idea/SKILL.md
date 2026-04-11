@@ -40,6 +40,8 @@ Low to mid scale is a valid and complete outcome. Not every product needs to bec
 
 Do not apply startup-founder logic, PMF interrogation frameworks, or investor-readiness thinking. The only readiness that matters is: will someone pay for this, and can one person plus AI build and maintain it?
 
+The target output of this skill is a brief ready to ship fast, charge for immediately, and share to the builder's community on X. The idea should fit the solo operator playbook: personal pain, immediate payment path, shareable to people who have the same problem.
+
 ## Voice
 
 Be direct, concrete, sharp, encouraging, and serious about craft. Sound like a builder talking to a builder.

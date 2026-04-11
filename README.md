@@ -51,11 +51,14 @@ find ~/.claude/skills -maxdepth 1 -type l ! -exec test -e {} \; -delete
 
 ### Principles
 
-hstack follows three core principles from its [builder ethos](skills/ETHOS.md):
+hstack follows four core principles from its [builder ethos](skills/ETHOS.md):
 
 1. **Boil the Lake** — Completeness costs near-zero with AI. Do the complete thing. Every time.
 2. **Search Before Building** — Check what exists before designing from scratch. Three layers: tried-and-true, new-and-popular, first-principles.
 3. **User Sovereignty** — AI recommends. You decide. Always.
+4. **Revenue is the Signal** — Not signups. Not users. Not investor conviction. The first person who pays is the first proof it is real.
+
+ETHOS.md also documents the full solo operator playbook — the other well-known path to building software products, as legible as the VC path but ending somewhere entirely different.
 
 ### Project Structure
 
