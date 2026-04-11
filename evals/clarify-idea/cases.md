@@ -1,4 +1,4 @@
-# think-product-idea eval cases
+# clarify-idea eval cases
 
 ## Case 1: First run bootstraps `.hstack`
 

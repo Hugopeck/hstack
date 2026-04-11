@@ -1,5 +1,5 @@
 ---
-skill: clarify-vision
+skill: create-vision
 created_at: <ISO-8601 timestamp>
 branch: <git-branch>
 plan_slug: <plan-slug>

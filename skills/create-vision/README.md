@@ -1,10 +1,10 @@
-# clarify-vision
+# create-vision
 
 Solo-builder skill for turning an idea doc or rough feature plan into a saved vision before implementation.
 
 ## What it does
 
-- takes a saved idea from `think-product-idea` or a rough plan file as input
+- takes a saved idea from `clarify-idea` or a rough plan file as input
 - challenges premises, compares 2–3 approaches, and clarifies scope
 - uses the same core mode-based review process as gstack’s `plan-ceo-review`, adapted for solo builders
 - keeps scope changes explicit and one decision at a time
@@ -27,15 +27,15 @@ On first use in an adopting repo, the skill should scaffold:
 Typical outputs:
 
 - `.hstack/vision/...-vision.md`
-- `.hstack/sessions/...-clarify-vision.md`
+- `.hstack/sessions/...-create-vision.md`
 - `.hstack/sessions/sessions.jsonl`
 
-## How it differs from `think-product-idea`
+## How it differs from `clarify-idea`
 
-- `think-product-idea` explores a rough concept and saves an idea doc
-- `clarify-vision` takes that idea doc, or a rough plan, and turns it into a sharper vision artifact before implementation
-- `think-product-idea` is about discovering the thing
-- `clarify-vision` is about choosing the right version of the thing
+- `clarify-idea` explores a rough concept and saves an idea doc
+- `create-vision` takes that idea doc, or a rough plan, and turns it into a sharper vision artifact before implementation
+- `clarify-idea` is about discovering the thing
+- `create-vision` is about choosing the right version of the thing
 
 ## What it does not do
 

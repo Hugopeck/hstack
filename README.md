@@ -1,12 +1,14 @@
 # hstack
 
-A lean, personal AI software factory built on composable skills and builder-first principles.
+hstack is a set of skills for solo operators who build software products with AI agents. One person, bootstrapped, running parallel agents across design, engineering, and product to ship things people pay for. Not startup tools. Not growth playbooks. A sharpened cognitive layer for the one-person company.
 
-hstack gives your coding agent sharp product thinking, structured idea development, and a builder ethos that prizes completeness over shortcuts. It started as a personal fork of [gstack](https://github.com/garrytan/gstack), stripped down to the pieces that actually earn their place.
+It started as a personal fork of [gstack](https://github.com/garrytan/gstack), stripped down to the pieces that actually earn their place.
 
 ## How It Works
 
 Skills activate automatically when your agent detects a matching context. Ask your agent to think through a product idea, and it will run a structured design workflow — questioning, landscape research, alternatives generation, visual sketches, and a saved design brief — without you configuring anything.
+
+hstack is building toward a complete set of discipline-level playbooks: product, design, engineering, devops, marketing. Each skill sharpens a different agent in the stack. The operator stays focused on direction and judgment; agents handle execution.
 
 Because skills are just Markdown files with clear instructions, they are easy to read, edit, and delete. Nothing is a black box.
 
@@ -44,16 +46,19 @@ find ~/.claude/skills -maxdepth 1 -type l ! -exec test -e {} \; -delete
 
 ### Skills
 
-- **clarify-vision** — Review an idea doc or rough feature plan before implementation. Runs a structured vision workflow: premise challenge, existing-leverage check, dream-state mapping, alternatives, mode-based scope review, and a saved vision artifact under `.hstack/vision/`.
-- **think-product-idea** — Explore and sharpen a rough product idea before writing code. Runs a structured workflow: context gathering, builder questioning, landscape awareness, alternatives generation, optional UI mockup, and a saved design brief under `.hstack/`.
+- **create-vision** — Review an idea doc or rough feature plan before implementation. Runs a structured vision workflow: premise challenge, existing-leverage check, dream-state mapping, alternatives, mode-based scope review, and a saved vision artifact under `.hstack/vision/`.
+- **clarify-idea** — Explore and sharpen a rough product idea before writing code. Runs a structured workflow: context gathering, builder questioning, landscape awareness, alternatives generation, optional UI mockup, and a saved design brief under `.hstack/`.
 
 ### Principles
 
-hstack follows three core principles from its [builder ethos](skills/ETHOS.md):
+hstack follows four core principles from its [builder ethos](skills/ETHOS.md):
 
 1. **Boil the Lake** — Completeness costs near-zero with AI. Do the complete thing. Every time.
 2. **Search Before Building** — Check what exists before designing from scratch. Three layers: tried-and-true, new-and-popular, first-principles.
 3. **User Sovereignty** — AI recommends. You decide. Always.
+4. **Revenue is the Signal** — Not signups. Not users. Not investor conviction. The first person who pays is the first proof it is real.
+
+ETHOS.md also documents the full solo operator playbook — the other well-known path to building software products, as legible as the VC path but ending somewhere entirely different.
 
 ### Project Structure
 
@@ -62,10 +67,10 @@ hstack/
 ├── setup.sh                        # Install & update script
 ├── skills/
 │   ├── ETHOS.md                    # Builder principles
-│   ├── clarify-vision/             # Vision review skill
+│   ├── create-vision/             # Vision review skill
 │   │   ├── SKILL.md
 │   │   └── assets/
-│   └── think-product-idea/         # Product idea skill
+│   └── clarify-idea/         # Product idea skill
 │       ├── SKILL.md
 │       └── assets/
 ├── evals/                          # Evaluation artifacts
@@ -74,7 +79,9 @@ hstack/
 
 ## Philosophy
 
-- **Builder mode, not startup mode.** Think about users and craft, not fundraising decks.
+- **One operator, many agents.** You direct; agents execute — across design, engineering, and product simultaneously. That is the new unit of production.
+- **Revenue is the signal.** Not signups. Not DAUs. Not investor conviction. The first person who pays for the thing is the first proof it is real.
+- **Sustainable over funded.** Low-to-mid scale with full ownership beats growth-stage with none.
 - **One question at a time.** Structured dialogue, not information dumps.
 - **Alternatives are mandatory.** Never stop at the first idea.
 - **Complete outputs over fragments.** Full design briefs, not scattered notes.

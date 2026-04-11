@@ -17,9 +17,9 @@ Optional additions:
 
 ## Shared assets
 
-- `ETHOS.md` — canonical local copy of the upstream gstack ethos, currently used by `think-product-idea`
+- `ETHOS.md` — canonical local copy of the upstream gstack ethos, currently used by `clarify-idea`
 
 ## Current skills
 
-- `clarify-vision/` — vision-stage review for solo builders, turning idea docs or rough plans into saved pre-implementation visions
-- `think-product-idea/` — builder-only idea development with saved briefs, alternatives, and optional mockups
+- `create-vision/` — vision-stage review for solo builders, turning idea docs or rough plans into saved pre-implementation visions
+- `clarify-idea/` — builder-only idea development with saved briefs, alternatives, and optional mockups

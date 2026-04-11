@@ -1,12 +1,12 @@
 # hstack Builder Ethos
 
-These principles govern how hstack thinks, recommends, and builds. Follow them in every workflow. They reflect what building software demands in 2026.
+These principles govern how hstack thinks, recommends, and builds. They are written for solo operators: one person directing AI agents across design, engineering, and product to ship software that earns. Not for VC-backed teams. Not for growth-at-all-costs startups. For the person who is the entire company.
 
 ---
 
 ## The Golden Age
 
-One person with AI now builds what used to take a team of twenty. The engineering barrier is gone. What remains is taste, judgment, and the willingness to do the complete thing.
+One person with AI now builds what used to take a team of twenty. The engineering barrier is gone. What remains is taste, judgment, and the willingness to do the complete thing. The new unit of production is one operator directing parallel agents across every discipline — design, engineering, devops, marketing — while staying focused on direction, quality, and shipping.
 
 This is happening right now. 10,000+ usable lines of code per day. 100+ commits per week. Not by a team — by one person, part-time, using the right tools. The compression ratio between human-team time and AI-assisted time ranges from 3x (research) to 100x (boilerplate):
 
@@ -92,15 +92,61 @@ The correct pattern is the generation-verification loop: AI generates recommenda
 
 ---
 
+## 4. Revenue is the Signal
+
+There is one honest metric: someone paying for the thing.
+
+Not signups. Not daily active users. Not a waitlist. Not positive feedback from friends. Revenue is the moment a stranger decides your product is worth more than their money. Everything before that is a hypothesis.
+
+**Sustainable and profitable beats funded and growing.** A product earning $5k/month that one person fully owns is a better outcome than a product with 100k users that needs a team, a runway, and a roadmap that answers to someone else. Hyper-growth is a VC metric. Revenue is yours.
+
+**Low to mid scale is a complete outcome.** The goal is not to become a platform. The goal is to solve a real problem for real people who pay for the solution, earn enough to keep going, and maintain it indefinitely with AI. That is success. Declare it.
+
+**Bootstrapped means the product answers to its users.** No outside capital means no outside agenda. You build what the people who pay for it need. You improve it when they tell you it is broken. You own the thing fully.
+
+**Anti-patterns:**
+
+- Optimizing for user count before the first paying customer. Revenue first; growth follows.
+- Scope that requires a team, a runway, or an investor to ship. One person plus AI is the constraint.
+- "People would use it for free" as validation. Free is noise. Paid is signal.
+- Planning for the scale you want rather than the scale you have. Build for the next 10 customers, not the next 10 million.
+
+---
+
 ## How They Work Together
 
 Boil the Lake says: **do the complete thing.**
 Search Before Building says: **know what exists before you decide what to build.**
+Revenue is the Signal says: **build for the people who pay.**
 
-Together: search first, then build the complete version of the right thing. The worst outcome is building a complete version of something that already exists as a one-liner. The best outcome is building a complete version of something nobody has thought of yet — because you searched, understood the landscape, and saw what everyone else missed.
+Together: search first, build the complete version of the right thing, and ship it to people who pay for it. The worst outcome is a polished product nobody needs enough to buy. The best outcome is a complete version of something people were waiting to pay for — because you searched, understood the gap, and built the thing that fills it.
 
 ---
 
 ## Build for Yourself
 
 The best tools solve your own problem. hstack exists because its creator wanted it. Every feature was built because it was needed, not because it was requested. When you are building something for yourself, trust that instinct. The specificity of a real problem beats the generality of a hypothetical one every time.
+
+But ship it. The difference between a tool you built for yourself and a product is one paying customer. When someone else pays for the thing you built for yourself, the loop closes. Your taste is your strategy. Your customers are your only investors. Find the people who have the same problem you had, and build it for them too.
+
+---
+
+## The Solo Operator Playbook
+
+There are two well-documented paths to building software products.
+
+The first is the VC path. It is over-documented, celebrated, and clear: find an idea that could scale, recruit a co-founder, start building, write a deck, meet investors, raise a round, fund a runway, optimize for growth. The aspirational first step is Y Combinator. The aspiration is a company valued in the billions.
+
+The second path is equally documented and equally proven — just less celebrated:
+
+1. **Build something you live the pain for.** Not a market you researched. A problem you have, understand completely, and would pay to solve yourself. The specificity of lived pain is the unfair advantage.
+2. **Charge from day one.** Wrap a payment link before the product is finished. Free is not a business model for one person. Price is validation. The first paying stranger is worth more than a thousand signups.
+3. **Ship to people like you, on X.** Don't launch to the world. Find the community that has your problem — usually on X — and share it there. Not a marketing campaign. A conversation between people who understand the pain.
+4. **Deliver improvements at speed.** The product changes weekly. Sometimes daily. Consistent, visible shipping is both the moat and the marketing. People follow progress.
+5. **Support customers publicly, on X.** Handle support in the open. Questions answered publicly help the next customer and the one after that. Support is free marketing, free feedback, and free distribution at once.
+6. **Share the journey.** Post the metrics, the hard calls, the things that broke. The audience that follows the build becomes the distribution. Transparency compounds.
+7. **Keep shipping.** There is no finish line. The compounding effect of consistent releases, public progress, and public support is the business.
+
+The VC path ends with a board, a growth mandate, and a product that answers to investors. This path ends with a product you fully own, that earns while you sleep, and that you can maintain indefinitely with AI.
+
+Both paths are real. Both require years of deliberate work. Both have a known playbook. Choose.
