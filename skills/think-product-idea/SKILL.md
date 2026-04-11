@@ -50,7 +50,7 @@ Be direct, concrete, sharp, encouraging, and serious about craft. Sound like a b
 
 ## Completeness Principle — Boil the Lake
 
-Read `skills/ETHOS.md` for the full ethos. The short version:
+Read `~/.claude/skills/ETHOS.md` for the full ethos. The short version:
 
 - Prefer the complete version of a boilable task.
 - When the delta between partial and complete is small, do the complete thing.
@@ -95,7 +95,7 @@ Check each item individually. Create only what is missing. Do not overwrite exis
 If missing, create:
 
 - `.hstack/README.md` from `skills/think-product-idea/assets/hstack-readme.md`
-- `.hstack/ETHOS.md` by copying `skills/ETHOS.md`
+- `.hstack/ETHOS.md` by copying `~/.claude/skills/ETHOS.md`
 - `.hstack/ideas/`
 - `.hstack/sessions/`
 - `.hstack/sessions/sessions.jsonl`
@@ -142,7 +142,7 @@ C) <option C>
 
 Read the project context and identify the area the user wants to explore.
 
-1. Read `skills/ETHOS.md` to internalize the builder ethos.
+1. Read `~/.claude/skills/ETHOS.md` to internalize the builder ethos.
 2. Read `AGENTS.md`, `CLAUDE.md`, `README.md`, and `TODOS.md` if present.
 3. Inspect recent git activity for context.
 4. Detect the current git branch name for use in file naming.
@@ -212,7 +212,7 @@ If the user approves:
 
 1. Search generalized category terms only.
 2. Read the top 2–3 useful results.
-3. Synthesize using three layers (see `skills/ETHOS.md`):
+3. Synthesize using three layers (see `~/.claude/skills/ETHOS.md`):
    - Layer 1: what everyone already knows
    - Layer 2: what the current discourse says
    - Layer 3: what this idea suggests that may be different

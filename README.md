@@ -12,15 +12,31 @@ Because skills are just Markdown files with clear instructions, they are easy to
 
 ## Installation
 
-### Claude Code
+Clone hstack and symlink the skills into Claude Code's skills directory:
 
-Paste this into Claude Code from your project directory:
-
+```bash
+git clone --depth 1 https://github.com/hugopeck/hstack.git ~/.hstack
+mkdir -p ~/.claude/skills
+ln -s ~/.hstack/skills/think-product-idea ~/.claude/skills/think-product-idea
+ln -s ~/.hstack/skills/ETHOS.md ~/.claude/skills/ETHOS.md
 ```
-Fetch and follow the instructions at https://raw.githubusercontent.com/hugopeck/hstack/refs/heads/main/INSTALL.md
+
+Start a new Claude Code session — skills activate automatically.
+
+### Updating
+
+```bash
+cd ~/.hstack && git pull
 ```
 
-This clones the repo into your `~/.claude/` directory and wires up the skills so they activate automatically in any project.
+Symlinks point to the clone, so updates take effect immediately.
+
+### Uninstalling
+
+```bash
+rm ~/.claude/skills/think-product-idea ~/.claude/skills/ETHOS.md
+rm -rf ~/.hstack
+```
 
 ## What's Inside
 
